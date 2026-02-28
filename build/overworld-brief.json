@@ -1,0 +1,22 @@
+{
+  "project_name": "create-a-16x16-overworld-grassland-tileset-with-",
+  "request": "Create a 16x16 overworld grassland tileset with paths, water, trees, and cliffs",
+  "style": "bright GBA-style",
+  "constraints": {
+    "tile_size": 16,
+    "palette_size": 24,
+    "animation_fps": 8
+  },
+  "deliverables": [
+    "source_aseprite",
+    "spritesheet_png",
+    "frame_metadata_json",
+    "tilemap_csv_or_json"
+  ],
+  "checklist": [
+    "Confirm perspective (top-down, side-view, or isometric)",
+    "Confirm palette and contrast targets",
+    "Confirm collision/solid tile conventions",
+    "Confirm animation tags and frame counts"
+  ]
+}
